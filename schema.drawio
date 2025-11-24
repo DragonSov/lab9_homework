@@ -1,0 +1,107 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0" version="29.0.3">
+  <diagram name="Overtime Flow" id="_GAx9p54VpHqXwoNe0q_">
+    <mxGraphModel dx="868" dy="446" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="gCLgEDZpC8yKet_0ANiT-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;labelBackgroundColor=none;fontColor=default;" edge="1" parent="1" source="gCLgEDZpC8yKet_0ANiT-2" target="gCLgEDZpC8yKet_0ANiT-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gCLgEDZpC8yKet_0ANiT-2" value="Начало" style="ellipse;whiteSpace=wrap;html=1;labelBackgroundColor=none;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="351" y="39" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="gCLgEDZpC8yKet_0ANiT-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="gCLgEDZpC8yKet_0ANiT-4">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="411" y="251" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gCLgEDZpC8yKet_0ANiT-4" value="&amp;nbsp; &amp;nbsp; int a, b;&lt;br&gt;&amp;nbsp; &amp;nbsp; double phi1, phi2;&lt;br&gt;&amp;nbsp; &amp;nbsp; char ch;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;labelBackgroundColor=none;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="341.5" y="132" width="139" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="gCLgEDZpC8yKet_0ANiT-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="gCLgEDZpC8yKet_0ANiT-7" target="gCLgEDZpC8yKet_0ANiT-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gCLgEDZpC8yKet_0ANiT-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="gCLgEDZpC8yKet_0ANiT-7" target="gCLgEDZpC8yKet_0ANiT-24">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="250" y="503" />
+              <mxPoint x="250" y="780" />
+              <mxPoint x="402" y="780" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gCLgEDZpC8yKet_0ANiT-7" value="y &amp;lt; a" style="rhombus;whiteSpace=wrap;html=1;labelBackgroundColor=none;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="371" y="473" width="80" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="gCLgEDZpC8yKet_0ANiT-9" value="&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; int half = (int)round(y * k1);&lt;br&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; int width = 2 * half + 1;&lt;br&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; int spaces = (max_width - width) / 2;&lt;br&gt;&lt;br&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; for (int i = 0; i &amp;lt; spaces; ++i)&amp;nbsp; putchar(&#39; &#39;);&lt;br&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; for (int i = 0; i &amp;lt; width; ++i)&amp;nbsp; putchar(ch);&lt;br&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; putchar(&#39;\n&#39;);" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="310.5" y="600" width="201" height="162.5" as="geometry" />
+        </mxCell>
+        <mxCell id="gCLgEDZpC8yKet_0ANiT-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="gCLgEDZpC8yKet_0ANiT-10" target="gCLgEDZpC8yKet_0ANiT-9">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="590" y="681" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gCLgEDZpC8yKet_0ANiT-10" value="++y" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="555" y="513" width="70" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="gCLgEDZpC8yKet_0ANiT-11" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="410" y="443" as="sourcePoint" />
+            <mxPoint x="593" y="513.0000000000001" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="593" y="443" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gCLgEDZpC8yKet_0ANiT-12" value="Конец" style="ellipse;whiteSpace=wrap;html=1;labelBackgroundColor=none;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="341.5" y="1169" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="gCLgEDZpC8yKet_0ANiT-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="gCLgEDZpC8yKet_0ANiT-15" target="gCLgEDZpC8yKet_0ANiT-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gCLgEDZpC8yKet_0ANiT-15" value="&amp;nbsp; &amp;nbsp; double k1 = tan((phi1 / 2.0) * M_PI / 180.0);&lt;br&gt;&amp;nbsp; &amp;nbsp; double k2 = tan((phi2 / 2.0) * M_PI / 180.0);" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="301" y="235" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="gCLgEDZpC8yKet_0ANiT-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="gCLgEDZpC8yKet_0ANiT-18" target="gCLgEDZpC8yKet_0ANiT-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gCLgEDZpC8yKet_0ANiT-18" value="&amp;nbsp; &amp;nbsp; int max_width1 = 2 * (int)round((a - 1) * k1) + 1;&lt;br&gt;&amp;nbsp; &amp;nbsp; int max_width2 = 2 * (int)round((b - 1) * k2) + 1;&lt;br&gt;&amp;nbsp; &amp;nbsp; int max_width = (max_width1 &amp;gt; max_width2) ? max_width1 : max_width2;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="275.5" y="323" width="271" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="gCLgEDZpC8yKet_0ANiT-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="gCLgEDZpC8yKet_0ANiT-24" target="gCLgEDZpC8yKet_0ANiT-25">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gCLgEDZpC8yKet_0ANiT-24" value="y &amp;lt; b" style="rhombus;whiteSpace=wrap;html=1;labelBackgroundColor=none;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="361.5" y="830" width="80" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="gCLgEDZpC8yKet_0ANiT-31" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="gCLgEDZpC8yKet_0ANiT-25" target="gCLgEDZpC8yKet_0ANiT-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gCLgEDZpC8yKet_0ANiT-25" value="&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; int half = (int)round((b - 1 - y) * k2);&lt;br&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; int width = 2 * half + 1;&lt;br&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; int spaces = (max_width - width) / 2;&lt;br&gt;&lt;br&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; for (int i = 0; i &amp;lt; spaces; ++i)&amp;nbsp; putchar(&#39; &#39;);&lt;br&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; for (int i = 0; i &amp;lt; width; ++i)&amp;nbsp; putchar(ch);&lt;br&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; putchar(&#39;\n&#39;);" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="301" y="957" width="201" height="162.5" as="geometry" />
+        </mxCell>
+        <mxCell id="gCLgEDZpC8yKet_0ANiT-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="gCLgEDZpC8yKet_0ANiT-27" target="gCLgEDZpC8yKet_0ANiT-25">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="580.5" y="1038" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gCLgEDZpC8yKet_0ANiT-27" value="++y" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="545.5" y="870" width="70" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="gCLgEDZpC8yKet_0ANiT-28" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="400.5" y="800" as="sourcePoint" />
+            <mxPoint x="583.5" y="870.0000000000001" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="583.5" y="800" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
